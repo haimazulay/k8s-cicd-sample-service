@@ -44,7 +44,7 @@ graph TD
 ## 🛠 Repository Structure
 
 | File/Directory | Description |
-| t| t |
+| --- | --- |
 | `app.py` | Production-ready Flask application with Gunicorn support. |
 | `Dockerfile` | Optimized multi-stage build definition. |
 | `helm/` | Helm chart with security context and resource policies. |
