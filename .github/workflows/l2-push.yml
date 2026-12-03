@@ -10,9 +10,10 @@ on:
 
 jobs:
   call-l2:
+    permissions:
+      contents: read
+      packages: write
     uses: haimazulay/github-k8s-cicd-templates/.github/workflows/l2-push-validate-and-build.yml@main
     with:
-      registry: ghcr.io
-      image_name: ghcr.io/${{ github.repository }}
       dockerfile_path: "./Dockerfile"
     secrets: inherit
